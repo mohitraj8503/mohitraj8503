@@ -1,14 +1,14 @@
 <div align="center">
-  <img src="assets/banner.png" alt="Mohit Raj — Technical Team Lead & Full-Stack Developer" width="100%" />
+  <img src="assets/banner.png" alt="Mohit Raj — Full Stack Developer" width="100%" />
 </div>
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohitraj8503/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://mohitraj8503.github.io/mohitraj.me)
-[![Tech Tomorrow](https://img.shields.io/badge/Tech_Tomorrow-2EA44F?style=flat-square&logo=vercel&logoColor=white)](https://techtomorrow.in)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mohitraj8503@gmail.com)
-[![GitHub Followers](https://img.shields.io/github/followers/mohitraj8503?style=flat-square&logo=github&label=Followers&color=24292F)](https://github.com/mohitraj8503)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-FFE01B?style=flat-square&logo=linkedin&logoColor=111827)](https://www.linkedin.com/in/mohitraj8503/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=googlechrome&logoColor=FFE01B)](https://mohitraj8503.github.io/mohitraj.me)
+[![Tech Tomorrow](https://img.shields.io/badge/Tech_Tomorrow-FFE01B?style=flat-square&logo=vercel&logoColor=111827)](https://techtomorrow.in)
+[![Email](https://img.shields.io/badge/Email-111827?style=flat-square&logo=gmail&logoColor=FFE01B)](mailto:mohitraj8503@gmail.com)
+[![GitHub Followers](https://img.shields.io/github/followers/mohitraj8503?style=flat-square&logo=github&logoColor=111827&label=Followers&labelColor=111827&color=FFE01B)](https://github.com/mohitraj8503)
 
 </div>
 
@@ -16,9 +16,9 @@
 
 ### About
 
-I'm **Mohit Raj**, a **Technical Team Lead & Full-Stack Developer** at **[Tech Tomorrow](https://techtomorrow.in)** and a 2nd-year **B.Tech (AI & Data Science)** undergraduate at **Arka Jain University, Jamshedpur**. I lead engineering teams building AI-powered EdTech systems, CivicTech platforms, and production-grade web applications, and serve as the **Lead of the Microsoft Learn Student Chapter (MLSC)** at Arka Jain University.
+I'm **Mohit Raj**, a **Full Stack Developer** building AI-powered EdTech systems, CivicTech platforms, and production-grade web applications. I work with **[Tech Tomorrow](https://techtomorrow.in)**, collaborate with **IBM**, serve as the **Lead of the Microsoft Learn Student Chapter (MLSC)** at **Arka Jain University, Jamshedpur**, and am pursuing my 2nd-year **B.Tech in Artificial Intelligence & Data Science**.
 
-- **Current Role** — Technical Team Lead & Full-Stack Developer @ [Tech Tomorrow](https://techtomorrow.in)
+- **Experience** — [Tech Tomorrow](https://techtomorrow.in) · **IBM**
 - **Community** — Lead, Microsoft Learn Student Chapter (MLSC) @ Arka Jain University
 - **Recognition** — Smart India Hackathon (SIH) Winner · Vishwakarma Awards
 
@@ -27,10 +27,12 @@ I'm **Mohit Raj**, a **Technical Team Lead & Full-Stack Developer** at **[Tech T
 ### Engineering & Product Architecture
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#FFE01B', 'primaryTextColor': '#111827', 'primaryBorderColor': '#111827', 'lineColor': '#111827', 'secondaryColor': '#FFFDF0', 'tertiaryColor': '#111827', 'clusterBkg': '#FFFDF0', 'clusterBorder': '#EAB308', 'fontFamily': 'Inter, system-ui, sans-serif' }}}%%
 flowchart LR
     subgraph Foundation["Leadership & Core"]
         direction TB
-        TT["Tech Tomorrow\nTechnical Team Lead"]
+        TT["Tech Tomorrow\nFull Stack Engineering"]
+        IBM["IBM\nEnterprise & AI Ecosystem"]
         MLSC["MLSC @ AJU\nChapter Lead"]
         EDU["B.Tech AI & Data Science\nArka Jain University"]
     end
@@ -78,45 +80,45 @@ flowchart LR
 
 **Languages**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=FFE01B)
+![JavaScript](https://img.shields.io/badge/JavaScript-FFE01B?style=flat-square&logo=javascript&logoColor=111827)
+![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=FFE01B)
+![Java](https://img.shields.io/badge/Java-FFE01B?style=flat-square&logo=openjdk&logoColor=111827)
+![C++](https://img.shields.io/badge/C++-111827?style=flat-square&logo=cplusplus&logoColor=FFE01B)
 
 **Frontend & UI**
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=FFE01B)
+![React](https://img.shields.io/badge/React-FFE01B?style=flat-square&logo=react&logoColor=111827)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111827?style=flat-square&logo=tailwind-css&logoColor=FFE01B)
+![HTML5](https://img.shields.io/badge/HTML5-FFE01B?style=flat-square&logo=html5&logoColor=111827)
+![CSS3](https://img.shields.io/badge/CSS3-111827?style=flat-square&logo=css3&logoColor=FFE01B)
 
 **Backend, Databases & Cloud**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-111827?style=flat-square&logo=nodedotjs&logoColor=FFE01B)
+![Express.js](https://img.shields.io/badge/Express.js-FFE01B?style=flat-square&logo=express&logoColor=111827)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=FFE01B)
+![Prisma](https://img.shields.io/badge/Prisma-FFE01B?style=flat-square&logo=prisma&logoColor=111827)
+![MongoDB](https://img.shields.io/badge/MongoDB-111827?style=flat-square&logo=mongodb&logoColor=FFE01B)
+![Supabase](https://img.shields.io/badge/Supabase-FFE01B?style=flat-square&logo=supabase&logoColor=111827)
+![Firebase](https://img.shields.io/badge/Firebase-111827?style=flat-square&logo=firebase&logoColor=FFE01B)
 
 ---
 
 ### GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=mohitraj8503&show_icons=true&hide_border=true" alt="Mohit Raj GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=mohitraj8503&layout=compact&hide_border=true" alt="Top Languages" height="165" />
+  <img src="https://github-readme-stats.shion.dev/api?username=mohitraj8503&show_icons=true&hide_border=true&title_color=EAB308&icon_color=FFE01B&text_color=6B7280&bg_color=00000000" alt="Mohit Raj GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=mohitraj8503&layout=compact&hide_border=true&title_color=EAB308&text_color=6B7280&bg_color=00000000" alt="Top Languages" height="165" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=mohitraj8503&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=mohitraj8503&hide_border=true&background=00000000&ring=FFE01B&fire=EAB308&currStreakLabel=EAB308&sideLabels=6B7280&currStreakNum=EAB308&sideNums=6B7280&dates=9CA3AF" alt="GitHub Streak" />
 </div>
 
 ---
 
 <div align="center">
-  <sub>Mohit Raj · Technical Team Lead @ <a href="https://techtomorrow.in">Tech Tomorrow</a> · Jamshedpur, India</sub>
+  <sub>Mohit Raj · Full Stack Developer · <a href="https://techtomorrow.in">Tech Tomorrow</a> · Jamshedpur, India</sub>
 </div>
