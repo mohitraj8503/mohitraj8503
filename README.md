@@ -24,20 +24,6 @@ I'm **Mohit Raj**, a **Full Stack Developer** building AI-powered EdTech systems
 
 ---
 
-### Featured Work
-
-| Project | Summary | Link |
-| :--- | :--- | :--- |
-| **[Oralyze](https://github.com/mohitraj8503/Oralyze)** | AI-powered oral & speech analysis platform | [Repository](https://github.com/mohitraj8503/Oralyze) |
-| **[JARVIS-Mark-LVII](https://github.com/mohitraj8503/JARVIS-Mark-LVII)** | Windows AI desktop assistant with 3D holographic HUD, voice & screen automation | [Repository](https://github.com/mohitraj8503/JARVIS-Mark-LVII) |
-| **Microsoft Learn Club AJU** | Official Microsoft Learn Student Chapter community & event platform at Arka Jain University | [GitHub](https://github.com/mohitraj8503) |
-| **Vedika** | AI-driven platform & intelligent assistant project | [GitHub](https://github.com/mohitraj8503) |
-| **[PresenceX-live](https://github.com/mohitraj8503/PresenceX-live)** | Smart real-time attendance & presence management system | [Repository](https://github.com/mohitraj8503/PresenceX-live) |
-| **[Markly](https://github.com/mohitraj8503/Markly)** | Kotlin-native AI academic assessment & step-wise paper evaluation system | [Repository](https://github.com/mohitraj8503/Markly) |
-| **[MyTuition](https://github.com/mohitraj8503/MyTuition)** | Tuition & coaching management platform | [Repository](https://github.com/mohitraj8503/MyTuition) |
-
----
-
 ### Tech Stack
 
 **Languages**
@@ -66,6 +52,20 @@ I'm **Mohit Raj**, a **Full Stack Developer** building AI-powered EdTech systems
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+---
+
+### Featured Work
+
+| Project | Summary | Link |
+| :--- | :--- | :--- |
+| **[Oralyze](https://github.com/mohitraj8503/Oralyze)** | AI-powered oral & speech analysis platform | [Repository](https://github.com/mohitraj8503/Oralyze) |
+| **[JARVIS-Mark-LVII](https://github.com/mohitraj8503/JARVIS-Mark-LVII)** | Windows AI desktop assistant with 3D holographic HUD, voice & screen automation | [Repository](https://github.com/mohitraj8503/JARVIS-Mark-LVII) |
+| **Microsoft Learn Club AJU** | Official Microsoft Learn Student Chapter community & event platform at Arka Jain University | [GitHub](https://github.com/mohitraj8503) |
+| **Vedika** | AI-driven platform & intelligent assistant project | [GitHub](https://github.com/mohitraj8503) |
+| **[PresenceX-live](https://github.com/mohitraj8503/PresenceX-live)** | Smart real-time attendance & presence management system | [Repository](https://github.com/mohitraj8503/PresenceX-live) |
+| **[Markly](https://github.com/mohitraj8503/Markly)** | Kotlin-native AI academic assessment & step-wise paper evaluation system | [Repository](https://github.com/mohitraj8503/Markly) |
+| **[MyTuition](https://github.com/mohitraj8503/MyTuition)** | Tuition & coaching management platform | [Repository](https://github.com/mohitraj8503/MyTuition) |
 
 ---
 
