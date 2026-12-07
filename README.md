@@ -61,8 +61,8 @@ I'm **Mohit Raj**, a **Full Stack Developer** building AI-powered EdTech systems
 | :--- | :--- | :--- |
 | **[Oralyze](https://github.com/mohitraj8503/Oralyze)** | AI-powered oral & speech analysis platform | [Repository](https://github.com/mohitraj8503/Oralyze) |
 | **[JARVIS-Mark-LVII](https://github.com/mohitraj8503/JARVIS-Mark-LVII)** | Windows AI desktop assistant with 3D holographic HUD, voice & screen automation | [Repository](https://github.com/mohitraj8503/JARVIS-Mark-LVII) |
-| **Microsoft Learn Club AJU** | Official Microsoft Learn Student Chapter community & event platform at Arka Jain University | [GitHub](https://github.com/mohitraj8503) |
-| **Vedika** | AI-driven platform & intelligent assistant project | [GitHub](https://github.com/mohitraj8503) |
+| **[kerala-migrant-health-system](https://github.com/mohitraj8503/kerala-migrant-health-system)** | ABHA-aligned digital health platform for 3.5M+ migrant workers *(SIH Winner)* | [Live App](https://kerala-migrant-health-system.vercel.app) |
+| **[Smart-Air-Shield](https://github.com/mohitraj8503/Smart-Air-Shield)** | Helmet-integrated dual PM2.5/PM10 air purifier for two-wheelers *(Vishwakarma Awards)* | [Repository](https://github.com/mohitraj8503/Smart-Air-Shield) |
 | **[PresenceX-live](https://github.com/mohitraj8503/PresenceX-live)** | Smart real-time attendance & presence management system | [Repository](https://github.com/mohitraj8503/PresenceX-live) |
 | **[Markly](https://github.com/mohitraj8503/Markly)** | Kotlin-native AI academic assessment & step-wise paper evaluation system | [Repository](https://github.com/mohitraj8503/Markly) |
 | **[MyTuition](https://github.com/mohitraj8503/MyTuition)** | Tuition & coaching management platform | [Repository](https://github.com/mohitraj8503/MyTuition) |
