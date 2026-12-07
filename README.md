@@ -9,6 +9,7 @@
 [![Tech Tomorrow](https://img.shields.io/badge/Tech_Tomorrow-2EA44F?style=flat-square&logo=vercel&logoColor=white)](https://techtomorrow.in)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mohitraj8503@gmail.com)
 [![GitHub Followers](https://img.shields.io/github/followers/mohitraj8503?style=flat-square&logo=github&label=Followers&color=24292F)](https://github.com/mohitraj8503)
+[![Open to Work](https://img.shields.io/badge/Open_to_Work-Internships_%26_Jobs-16A34A?style=flat-square)](mailto:mohitraj8503@gmail.com)
 
 </div>
 
@@ -21,6 +22,7 @@ I'm **Mohit Raj**, a **Full Stack Developer** building AI-powered EdTech systems
 - **Experience** — [Tech Tomorrow](https://techtomorrow.in) · **IBM**
 - **Community** — Lead, Microsoft Learn Student Chapter (MLSC) @ Arka Jain University
 - **Recognition** — Smart India Hackathon (SIH) Winner · Vishwakarma Awards
+- **Availability** — Open to Work for Internships and Full-Time Engineering Roles
 
 ---
 
@@ -61,10 +63,8 @@ I'm **Mohit Raj**, a **Full Stack Developer** building AI-powered EdTech systems
 | :--- | :--- | :--- |
 | **[Oralyze](https://github.com/mohitraj8503/Oralyze)** | AI-powered oral & speech analysis platform | [Repository](https://github.com/mohitraj8503/Oralyze) |
 | **[JARVIS-Mark-LVII](https://github.com/mohitraj8503/JARVIS-Mark-LVII)** | Windows AI desktop assistant with 3D holographic HUD, voice & screen automation | [Repository](https://github.com/mohitraj8503/JARVIS-Mark-LVII) |
-| **[kerala-migrant-health-system](https://github.com/mohitraj8503/kerala-migrant-health-system)** | ABHA-aligned digital health platform for 3.5M+ migrant workers *(SIH Winner)* | [Live App](https://kerala-migrant-health-system.vercel.app) |
-| **[Smart-Air-Shield](https://github.com/mohitraj8503/Smart-Air-Shield)** | Helmet-integrated dual PM2.5/PM10 air purifier for two-wheelers *(Vishwakarma Awards)* | [Repository](https://github.com/mohitraj8503/Smart-Air-Shield) |
-| **Microsoft Learn Club AJU** | Official Microsoft Learn Student Chapter community & event platform at Arka Jain University | [GitHub](https://github.com/mohitraj8503) |
-| **Vedika** | AI-driven platform & intelligent assistant project | Download *(link pending)* |
+| **[Microsoft Learn Club AJU](https://ajumicrosoft.in/)** | Official Microsoft Learn Student Chapter community & event platform at Arka Jain University | [Website](https://ajumicrosoft.in/) |
+| **Vedika** | Online pandit booking app | [GitHub](https://github.com/mohitraj8503) |
 | **[PresenceX-live](https://github.com/mohitraj8503/PresenceX-live)** | Smart real-time attendance & presence management system | [Repository](https://github.com/mohitraj8503/PresenceX-live) |
 | **[Markly](https://github.com/mohitraj8503/Markly)** | Kotlin-native AI academic assessment & step-wise paper evaluation system | [Repository](https://github.com/mohitraj8503/Markly) |
 | **[MyTuition](https://github.com/mohitraj8503/MyTuition)** | Tuition & coaching management platform | [Repository](https://github.com/mohitraj8503/MyTuition) |
